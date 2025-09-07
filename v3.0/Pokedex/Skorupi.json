@@ -135,5 +135,9 @@
             "Learned": "Ace",
             "Name": "Poison Tail"
         }
+    ],
+    "Habitats": [
+        "Deserts",
+        "Swamps, Bogs, and Marshes"
     ]
 }

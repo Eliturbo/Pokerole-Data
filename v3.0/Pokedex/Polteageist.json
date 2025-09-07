@@ -139,5 +139,9 @@
             "Learned": "Ace",
             "Name": "Substitute"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Ruins and Cemeteries"
     ]
 }

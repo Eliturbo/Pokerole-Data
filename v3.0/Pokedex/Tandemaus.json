@@ -111,5 +111,10 @@
             "Learned": "Ace",
             "Name": "Swift"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Fields and Meadows",
+        "Temperate, Deciduous Forests"
     ]
 }

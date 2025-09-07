@@ -135,5 +135,10 @@
             "Learned": "Ace",
             "Name": "Copycat"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Fields and Meadows",
+        "Woodlands"
     ]
 }

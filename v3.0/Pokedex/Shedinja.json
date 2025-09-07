@@ -139,5 +139,9 @@
             "Learned": "Ace",
             "Name": "Poltergeist"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

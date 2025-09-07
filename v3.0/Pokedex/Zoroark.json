@@ -143,5 +143,10 @@
             "Learned": "Ace",
             "Name": "Lash Out"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

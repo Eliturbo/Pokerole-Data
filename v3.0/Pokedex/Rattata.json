@@ -115,5 +115,10 @@
             "Learned": "Ace",
             "Name": "Iron Tail"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Fields and Meadows",
+        "Grasslands, Savannas, Plains, and Prairies"
     ]
 }

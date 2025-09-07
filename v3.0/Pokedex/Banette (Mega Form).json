@@ -33,7 +33,7 @@
         "Kilograms": 13.0,
         "Pounds": 28.7
     },
-    "DexDescription": "The power of the Mega Stone rips the layer keeping all the cursed energy in. Its vindictive nature is so overwhelming that it can\u2019t help but to curse its own Trainer.",
+    "DexDescription": "The power of the Mega Stone rips the layer keeping all the cursed energy in. Its vindictive nature is so overwhelming that it can’t help but to curse its own Trainer.",
     "Evolutions": [
         {
             "From": "Banette",
@@ -131,5 +131,6 @@
             "Learned": "Ace",
             "Name": "Gunk Shot"
         }
-    ]
+    ],
+    "Habitats": []
 }

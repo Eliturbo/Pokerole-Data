@@ -149,5 +149,9 @@
             "Learned": "Ace",
             "Name": "Misty Terrain"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Temperate, Deciduous Forests"
     ]
 }

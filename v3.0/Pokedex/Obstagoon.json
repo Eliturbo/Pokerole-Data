@@ -143,5 +143,9 @@
             "Learned": "Ace",
             "Name": "Iron Defense"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Grasslands, Savannas, Plains, and Prairies"
     ]
 }

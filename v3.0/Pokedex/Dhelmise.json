@@ -137,5 +137,9 @@
             "Learned": "Ace",
             "Name": "Surf"
         }
+    ],
+    "Habitats": [
+        "Oceanic Abysses",
+        "Open Ocean and the Continental Shelf"
     ]
 }

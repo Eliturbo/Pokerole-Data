@@ -116,5 +116,8 @@
             "Learned": "Ace",
             "Name": "Fire Blast"
         }
+    ],
+    "Habitats": [
+        "Caves"
     ]
 }

@@ -63,5 +63,12 @@
             "Learned": "Advanced",
             "Name": "Charge Beam"
         }
+    ],
+    "Habitats": [
+        "Beaches",
+        "Caves",
+        "Lakes",
+        "Lakesides and Riversides",
+        "Streams and Rivers"
     ]
 }

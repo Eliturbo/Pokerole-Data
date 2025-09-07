@@ -135,5 +135,12 @@
             "Learned": "Ace",
             "Name": "Light Screen"
         }
+    ],
+    "Habitats": [
+        "Beaches",
+        "Caves",
+        "Lakes",
+        "Lakesides and Riversides",
+        "Streams and Rivers"
     ]
 }

@@ -143,5 +143,9 @@
             "Learned": "Ace",
             "Name": "Giga Drain"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Temperate, Deciduous Forests"
     ]
 }

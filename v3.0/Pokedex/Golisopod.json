@@ -139,5 +139,9 @@
             "Learned": "Ace",
             "Name": "Skitter Smack"
         }
+    ],
+    "Habitats": [
+        "Beaches",
+        "Oceanic Abysses"
     ]
 }

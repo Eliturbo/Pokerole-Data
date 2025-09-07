@@ -123,5 +123,10 @@
             "Learned": "Ace",
             "Name": "Air Cutter"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Fields and Meadows",
+        "Woodlands"
     ]
 }

@@ -147,5 +147,11 @@
             "Learned": "Ace",
             "Name": "Shock Wave"
         }
+    ],
+    "Habitats": [
+        "Beaches",
+        "Open Ocean and the Continental Shelf",
+        "Polar Seas",
+        "Tropical Seas and Coral Reefs"
     ]
 }

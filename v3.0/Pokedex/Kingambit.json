@@ -147,5 +147,10 @@
             "Learned": "Ace",
             "Name": "Poison Jab"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Lakesides and Riversides",
+        "Mountains"
     ]
 }

@@ -127,5 +127,11 @@
             "Learned": "Ace",
             "Name": "Soak"
         }
+    ],
+    "Habitats": [
+        "Beaches",
+        "Lakesides and Riversides",
+        "Open Ocean and the Continental Shelf",
+        "Streams and Rivers"
     ]
 }

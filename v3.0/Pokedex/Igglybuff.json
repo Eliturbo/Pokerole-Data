@@ -96,5 +96,9 @@
             "Learned": "Ace",
             "Name": "Bounce"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Temperate, Deciduous Forests"
     ]
 }

@@ -121,5 +121,9 @@
             "Learned": "Ace",
             "Name": "Block"
         }
+    ],
+    "Habitats": [
+        "Mountains",
+        "Temperate, Deciduous Forests"
     ]
 }

@@ -119,5 +119,9 @@
             "Learned": "Ace",
             "Name": "Trailblaze"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Deserts"
     ]
 }

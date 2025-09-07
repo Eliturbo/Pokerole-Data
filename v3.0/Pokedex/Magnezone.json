@@ -143,5 +143,8 @@
             "Learned": "Ace",
             "Name": "Steel Beam"
         }
+    ],
+    "Habitats": [
+        "Electromagnetically-Active Areas"
     ]
 }

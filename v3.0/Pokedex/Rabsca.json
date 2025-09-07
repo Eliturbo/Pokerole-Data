@@ -135,5 +135,8 @@
             "Learned": "Ace",
             "Name": "Recover"
         }
+    ],
+    "Habitats": [
+        "Deserts"
     ]
 }

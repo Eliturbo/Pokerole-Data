@@ -127,5 +127,9 @@
             "Learned": "Ace",
             "Name": "Super Fang"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Temperate, Deciduous Forests"
     ]
 }

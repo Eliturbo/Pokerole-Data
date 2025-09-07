@@ -151,5 +151,10 @@
             "Learned": "Ace",
             "Name": "Infestation"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Mountains",
+        "Temperate, Deciduous Forests"
     ]
 }

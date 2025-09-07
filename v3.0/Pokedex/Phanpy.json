@@ -111,5 +111,9 @@
             "Learned": "Ace",
             "Name": "Ice Shard"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Grasslands, Savannas, Plains, and Prairies"
     ]
 }

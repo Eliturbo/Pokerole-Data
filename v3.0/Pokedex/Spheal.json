@@ -119,5 +119,9 @@
             "Learned": "Ace",
             "Name": "Bulldoze"
         }
+    ],
+    "Habitats": [
+        "Glaciers, Mountain Peaks, and Icy Caves",
+        "Polar Seas"
     ]
 }

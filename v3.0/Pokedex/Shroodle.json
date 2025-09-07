@@ -115,5 +115,10 @@
             "Learned": "Ace",
             "Name": "Parting Shot"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Tropical Jungles",
+        "Woodlands"
     ]
 }

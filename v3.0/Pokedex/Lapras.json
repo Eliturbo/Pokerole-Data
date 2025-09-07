@@ -125,5 +125,9 @@
             "Learned": "Ace",
             "Name": "Outrage"
         }
+    ],
+    "Habitats": [
+        "Polar Seas",
+        "Tropical Seas and Coral Reefs"
     ]
 }

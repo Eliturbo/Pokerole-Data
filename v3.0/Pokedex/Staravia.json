@@ -116,5 +116,10 @@
             "Learned": "Ace",
             "Name": "Uproar"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Mountains",
+        "Temperate, Deciduous Forests"
     ]
 }

@@ -127,5 +127,9 @@
             "Learned": "Ace",
             "Name": "Horn Drill"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

@@ -95,5 +95,9 @@
             "Learned": "Ace",
             "Name": "Drain Punch"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Temperate, Deciduous Forests"
     ]
 }

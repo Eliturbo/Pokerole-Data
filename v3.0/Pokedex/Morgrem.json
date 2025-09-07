@@ -132,5 +132,9 @@
             "Learned": "Ace",
             "Name": "Drain Punch"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Woodlands"
     ]
 }

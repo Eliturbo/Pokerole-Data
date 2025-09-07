@@ -134,5 +134,9 @@
             "Learned": "Ace",
             "Name": "Trick Room"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

@@ -139,5 +139,9 @@
             "Learned": "Ace",
             "Name": "Hex"
         }
+    ],
+    "Habitats": [
+        "Mountains",
+        "Ruins and Cemeteries"
     ]
 }

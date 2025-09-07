@@ -155,5 +155,9 @@
             "Learned": "Ace",
             "Name": "Magnet Rise"
         }
+    ],
+    "Habitats": [
+        "Ruins and Cemeteries",
+        "Volcanoes"
     ]
 }

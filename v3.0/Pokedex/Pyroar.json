@@ -135,5 +135,9 @@
             "Learned": "Ace",
             "Name": "Heat Wave"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Grasslands, Savannas, Plains, and Prairies"
     ]
 }

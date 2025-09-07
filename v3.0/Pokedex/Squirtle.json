@@ -123,5 +123,9 @@
             "Learned": "Ace",
             "Name": "Water Pledge"
         }
+    ],
+    "Habitats": [
+        "Lakes",
+        "Ponds"
     ]
 }

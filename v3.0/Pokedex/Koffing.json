@@ -121,5 +121,9 @@
             "Learned": "Ace",
             "Name": "Corrosive Gas"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Volcanoes"
     ]
 }

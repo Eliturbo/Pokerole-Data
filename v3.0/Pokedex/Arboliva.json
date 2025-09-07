@@ -143,5 +143,9 @@
             "Learned": "Ace",
             "Name": "Synthesis"
         }
+    ],
+    "Habitats": [
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Mountains"
     ]
 }

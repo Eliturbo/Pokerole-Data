@@ -127,5 +127,10 @@
             "Learned": "Ace",
             "Name": "Super Fang"
         }
+    ],
+    "Habitats": [
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Temperate, Deciduous Forests",
+        "Tundras and Boreal Forests"
     ]
 }

@@ -125,5 +125,9 @@
             "Learned": "Ace",
             "Name": "Shadow Claw"
         }
+    ],
+    "Habitats": [
+        "Mountains",
+        "Temperate, Deciduous Forests"
     ]
 }

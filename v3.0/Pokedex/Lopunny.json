@@ -153,5 +153,11 @@
             "Learned": "Ace",
             "Name": "Fake Tears"
         }
+    ],
+    "Habitats": [
+        "Lakesides and Riversides",
+        "Mountains",
+        "Temperate, Deciduous Forests",
+        "Tundras and Boreal Forests"
     ]
 }

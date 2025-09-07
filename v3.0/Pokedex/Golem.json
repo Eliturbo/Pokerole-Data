@@ -126,5 +126,10 @@
             "Learned": "Ace",
             "Name": "Wide Guard"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Mountains",
+        "Volcanoes"
     ]
 }

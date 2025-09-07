@@ -90,5 +90,10 @@
             "Learned": "Ace",
             "Name": "Electroweb"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Lakesides and Riversides",
+        "Temperate, Deciduous Forests"
     ]
 }

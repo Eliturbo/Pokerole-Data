@@ -139,5 +139,9 @@
             "Learned": "Ace",
             "Name": "Draco Meteor"
         }
+    ],
+    "Habitats": [
+        "Lakes",
+        "Open Ocean and the Continental Shelf"
     ]
 }

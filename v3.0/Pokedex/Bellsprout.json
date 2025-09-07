@@ -115,5 +115,9 @@
             "Learned": "Ace",
             "Name": "Tickle"
         }
+    ],
+    "Habitats": [
+        "Swamps, Bogs, and Marshes",
+        "Tropical Jungles"
     ]
 }

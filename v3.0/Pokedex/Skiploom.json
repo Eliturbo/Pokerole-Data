@@ -144,5 +144,10 @@
             "Learned": "Ace",
             "Name": "Sunny Day"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Mountains",
+        "Temperate, Deciduous Forests"
     ]
 }

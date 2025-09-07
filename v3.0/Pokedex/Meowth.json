@@ -119,5 +119,9 @@
             "Learned": "Ace",
             "Name": "Sing"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Temperate, Deciduous Forests"
     ]
 }

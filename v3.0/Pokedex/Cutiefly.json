@@ -115,5 +115,9 @@
             "Learned": "Ace",
             "Name": "Infestation"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Fields and Meadows"
     ]
 }

@@ -132,5 +132,9 @@
             "Learned": "Ace",
             "Name": "Dragon Rush"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Mountains"
     ]
 }

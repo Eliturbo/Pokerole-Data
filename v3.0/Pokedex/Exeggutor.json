@@ -127,5 +127,10 @@
             "Learned": "Ace",
             "Name": "Ingrain"
         }
+    ],
+    "Habitats": [
+        "Beaches",
+        "Temperate, Deciduous Forests",
+        "Tropical Jungles"
     ]
 }

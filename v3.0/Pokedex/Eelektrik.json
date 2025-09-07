@@ -120,5 +120,12 @@
             "Learned": "Ace",
             "Name": "Iron Tail"
         }
+    ],
+    "Habitats": [
+        "Beaches",
+        "Caves",
+        "Lakes",
+        "Lakesides and Riversides",
+        "Streams and Rivers"
     ]
 }

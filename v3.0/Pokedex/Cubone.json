@@ -129,5 +129,10 @@
             "Learned": "Ace",
             "Name": "Detect"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Caves",
+        "Mountains"
     ]
 }

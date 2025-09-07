@@ -136,5 +136,8 @@
             "Learned": "Ace",
             "Name": "Iron Tail"
         }
+    ],
+    "Habitats": [
+        "Deserts"
     ]
 }

@@ -24,7 +24,6 @@
     "Legendary": false,
     "GoodStarter": true,
     "_id": "slowpoke-galarian-form",
-    "DexCategory": "Dopey Pokémon",
     "DexCategory": "Slowpoke born in Galar develop a sharper mind than others from their species, even though their expressions still seem a little dopey. Due to their different diets, the sap at the tip of their tails acquires a spicy flavor.",
     "Height": {
         "Meters": 1.2,
@@ -36,16 +35,16 @@
     },
     "DexDescription": "",
     "Evolutions": [
-            {
-                "To": "Slowbro (Galar Form)",
-                "Kind": "Special",
-                "Special": "Grab Shellder by Tongue"
-            },
-            {
-                "To": "Slowking (Galar Form)",
-                "Kind": "Trade",
-                "Item": "King's Rock"
-            }
+        {
+            "To": "Slowbro (Galar Form)",
+            "Kind": "Special",
+            "Special": "Grab Shellder by Tongue"
+        },
+        {
+            "To": "Slowking (Galar Form)",
+            "Kind": "Trade",
+            "Item": "King's Rock"
+        }
     ],
     "Image": "slowpoke-galarian-form.png",
     "Moves": [
@@ -129,5 +128,9 @@
             "Learned": "Ace",
             "Name": "Belch"
         }
+    ],
+    "Habitats": [
+        "Beaches",
+        "Lakesides and Riversides"
     ]
 }

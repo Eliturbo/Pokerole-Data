@@ -127,5 +127,9 @@
             "Learned": "Ace",
             "Name": "Feint Attack"
         }
+    ],
+    "Habitats": [
+        "Deserts",
+        "Temperate, Deciduous Forests"
     ]
 }

@@ -152,5 +152,10 @@
             "Learned": "Ace",
             "Name": "Foul Play"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Caves",
+        "Mountains"
     ]
 }

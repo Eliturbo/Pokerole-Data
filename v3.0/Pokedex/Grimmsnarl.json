@@ -143,5 +143,9 @@
             "Learned": "Ace",
             "Name": "Darkest Lariat"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Woodlands"
     ]
 }

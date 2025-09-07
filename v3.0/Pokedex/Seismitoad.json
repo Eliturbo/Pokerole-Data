@@ -139,5 +139,10 @@
             "Learned": "Ace",
             "Name": "Bounce"
         }
+    ],
+    "Habitats": [
+        "Lakesides and Riversides",
+        "Ponds",
+        "Swamps, Bogs, and Marshes"
     ]
 }

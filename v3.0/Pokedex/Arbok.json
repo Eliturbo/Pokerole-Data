@@ -147,5 +147,9 @@
             "Learned": "Ace",
             "Name": "Aqua Tail"
         }
+    ],
+    "Habitats": [
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Tropical Jungles"
     ]
 }

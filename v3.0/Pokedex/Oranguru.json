@@ -133,5 +133,9 @@
             "Learned": "Ace",
             "Name": "Imprison"
         }
+    ],
+    "Habitats": [
+        "Mountains",
+        "Tropical Jungles"
     ]
 }

@@ -123,5 +123,9 @@
             "Learned": "Ace",
             "Name": "Mirror Coat"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Mountains"
     ]
 }

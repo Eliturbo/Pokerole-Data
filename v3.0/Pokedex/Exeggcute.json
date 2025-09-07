@@ -129,5 +129,9 @@
             "Learned": "Ace",
             "Name": "Grassy Glide"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Tropical Jungles"
     ]
 }

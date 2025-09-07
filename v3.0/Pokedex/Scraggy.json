@@ -127,5 +127,9 @@
             "Learned": "Ace",
             "Name": "Fire Punch"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Deserts"
     ]
 }

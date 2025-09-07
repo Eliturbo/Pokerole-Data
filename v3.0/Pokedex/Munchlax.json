@@ -144,5 +144,10 @@
             "Learned": "Ace",
             "Name": "Power-Up Punch"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Mountains",
+        "Temperate, Deciduous Forests"
     ]
 }

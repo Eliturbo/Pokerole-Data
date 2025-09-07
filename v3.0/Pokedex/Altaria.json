@@ -148,5 +148,10 @@
             "Learned": "Ace",
             "Name": "Substitute"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Temperate, Deciduous Forests",
+        "Volcanoes"
     ]
 }

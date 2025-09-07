@@ -135,5 +135,11 @@
             "Learned": "Ace",
             "Name": "Dazzling Gleam"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Ponds",
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

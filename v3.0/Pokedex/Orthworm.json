@@ -117,5 +117,9 @@
             "Learned": "Ace",
             "Name": "Endure"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Deserts"
     ]
 }

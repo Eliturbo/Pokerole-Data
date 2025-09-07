@@ -111,5 +111,8 @@
             "Learned": "Ace",
             "Name": "Scale Shot"
         }
+    ],
+    "Habitats": [
+        "Deserts"
     ]
 }

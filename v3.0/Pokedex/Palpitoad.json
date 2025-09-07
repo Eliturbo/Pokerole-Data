@@ -120,5 +120,10 @@
             "Learned": "Ace",
             "Name": "Weather Ball"
         }
+    ],
+    "Habitats": [
+        "Lakesides and Riversides",
+        "Ponds",
+        "Swamps, Bogs, and Marshes"
     ]
 }

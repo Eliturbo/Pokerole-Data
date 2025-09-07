@@ -127,5 +127,9 @@
             "Learned": "Ace",
             "Name": "Steel Roller"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Mountains"
     ]
 }

@@ -107,5 +107,10 @@
             "Learned": "Ace",
             "Name": "Hydro Pump"
         }
+    ],
+    "Habitats": [
+        "Lakes",
+        "Ponds",
+        "Swamps, Bogs, and Marshes"
     ]
 }

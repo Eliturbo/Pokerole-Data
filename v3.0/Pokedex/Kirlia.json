@@ -141,5 +141,9 @@
             "Learned": "Ace",
             "Name": "Grudge"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Temperate, Deciduous Forests"
     ]
 }

@@ -125,5 +125,11 @@
             "Learned": "Ace",
             "Name": "Fake Tears"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Electromagnetically-Active Areas",
+        "Fields and Meadows",
+        "Temperate, Deciduous Forests"
     ]
 }

@@ -115,5 +115,9 @@
             "Learned": "Ace",
             "Name": "Dark Pulse"
         }
+    ],
+    "Habitats": [
+        "Ponds",
+        "Woodlands"
     ]
 }

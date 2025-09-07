@@ -132,5 +132,9 @@
             "Learned": "Ace",
             "Name": "Expanding Force"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Temperate, Deciduous Forests"
     ]
 }

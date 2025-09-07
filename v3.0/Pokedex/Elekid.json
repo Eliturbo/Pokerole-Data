@@ -115,5 +115,9 @@
             "Learned": "Ace",
             "Name": "Meditate"
         }
+    ],
+    "Habitats": [
+        "Electromagnetically-Active Areas",
+        "Fields and Meadows"
     ]
 }

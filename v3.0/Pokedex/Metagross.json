@@ -140,5 +140,9 @@
             "Learned": "Ace",
             "Name": "Expanding Force"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Electromagnetically-Active Areas"
     ]
 }

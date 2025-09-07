@@ -151,5 +151,9 @@
             "Learned": "Ace",
             "Name": "Rage Powder"
         }
+    ],
+    "Habitats": [
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Tropical Jungles"
     ]
 }

@@ -127,5 +127,9 @@
             "Learned": "Ace",
             "Name": "Focus Energy"
         }
+    ],
+    "Habitats": [
+        "Deserts",
+        "Ruins and Cemeteries"
     ]
 }

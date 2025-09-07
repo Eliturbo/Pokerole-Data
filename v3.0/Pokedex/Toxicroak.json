@@ -131,5 +131,9 @@
             "Learned": "Ace",
             "Name": "Lash Out"
         }
+    ],
+    "Habitats": [
+        "Swamps, Bogs, and Marshes",
+        "Tropical Jungles"
     ]
 }

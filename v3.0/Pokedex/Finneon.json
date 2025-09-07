@@ -123,5 +123,11 @@
             "Learned": "Ace",
             "Name": "Aurora Beam"
         }
+    ],
+    "Habitats": [
+        "Oceanic Abysses",
+        "Open Ocean and the Continental Shelf",
+        "Streams and Rivers",
+        "Tropical Seas and Coral Reefs"
     ]
 }

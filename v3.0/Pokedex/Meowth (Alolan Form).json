@@ -119,5 +119,9 @@
             "Learned": "Ace",
             "Name": "Spite"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Fields and Meadows"
     ]
 }

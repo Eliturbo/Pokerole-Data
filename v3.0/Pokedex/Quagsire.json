@@ -127,5 +127,12 @@
             "Learned": "Ace",
             "Name": "Body Press"
         }
+    ],
+    "Habitats": [
+        "Lakes",
+        "Lakesides and Riversides",
+        "Ponds",
+        "Streams and Rivers",
+        "Swamps, Bogs, and Marshes"
     ]
 }

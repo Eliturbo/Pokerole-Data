@@ -139,5 +139,10 @@
             "Learned": "Ace",
             "Name": "Bug Buzz"
         }
+    ],
+    "Habitats": [
+        "Electromagnetically-Active Areas",
+        "Tropical Jungles",
+        "Woodlands"
     ]
 }

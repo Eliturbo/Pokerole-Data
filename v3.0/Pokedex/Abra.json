@@ -75,5 +75,9 @@
             "Learned": "Ace",
             "Name": "Future Sight"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Ruins and Cemeteries"
     ]
 }

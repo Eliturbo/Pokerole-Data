@@ -124,5 +124,9 @@
             "Learned": "Ace",
             "Name": "Self Destruct"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Electromagnetically-Active Areas"
     ]
 }

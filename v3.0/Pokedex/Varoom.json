@@ -115,5 +115,9 @@
             "Learned": "Ace",
             "Name": "Sludge Bomb"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Electromagnetically-Active Areas"
     ]
 }

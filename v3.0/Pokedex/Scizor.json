@@ -140,5 +140,10 @@
             "Learned": "Ace",
             "Name": "Dual Wingbeat"
         }
+    ],
+    "Habitats": [
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

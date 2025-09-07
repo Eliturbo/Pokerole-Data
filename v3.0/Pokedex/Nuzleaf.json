@@ -144,5 +144,9 @@
             "Learned": "Ace",
             "Name": "Foul Play"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

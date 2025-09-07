@@ -115,5 +115,9 @@
             "Learned": "Ace",
             "Name": "Rock Polish"
         }
+    ],
+    "Habitats": [
+        "Mountains",
+        "Temperate, Deciduous Forests"
     ]
 }

@@ -123,5 +123,11 @@
             "Learned": "Ace",
             "Name": "Thief"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Swamps, Bogs, and Marshes",
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

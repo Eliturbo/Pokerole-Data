@@ -119,5 +119,10 @@
             "Learned": "Ace",
             "Name": "Gunk Shot"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Tropical Jungles",
+        "Woodlands"
     ]
 }

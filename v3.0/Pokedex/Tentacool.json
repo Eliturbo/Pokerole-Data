@@ -135,5 +135,10 @@
             "Learned": "Ace",
             "Name": "Magic Coat"
         }
+    ],
+    "Habitats": [
+        "Open Ocean and the Continental Shelf",
+        "Polar Seas",
+        "Tropical Seas and Coral Reefs"
     ]
 }

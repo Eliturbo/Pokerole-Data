@@ -119,5 +119,11 @@
             "Learned": "Ace",
             "Name": "Icy Wind"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Ponds",
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

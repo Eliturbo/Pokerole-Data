@@ -137,5 +137,10 @@
             "Learned": "Ace",
             "Name": "Superpower"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Mountains",
+        "Tropical Jungles"
     ]
 }

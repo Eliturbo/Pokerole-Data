@@ -127,5 +127,11 @@
             "Learned": "Ace",
             "Name": "Smack Down"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Mountains",
+        "Temperate, Deciduous Forests",
+        "Tundras and Boreal Forests"
     ]
 }

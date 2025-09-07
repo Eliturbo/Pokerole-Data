@@ -152,5 +152,9 @@
             "Learned": "Ace",
             "Name": "Overheat"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Volcanoes"
     ]
 }

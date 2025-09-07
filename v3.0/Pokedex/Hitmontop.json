@@ -132,5 +132,9 @@
             "Learned": "Ace",
             "Name": "Twister"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Mountains"
     ]
 }

@@ -111,5 +111,9 @@
             "Learned": "Ace",
             "Name": "Nasty Plot"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Fields and Meadows"
     ]
 }

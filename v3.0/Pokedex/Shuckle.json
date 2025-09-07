@@ -125,5 +125,10 @@
             "Learned": "Ace",
             "Name": "Toxic"
         }
+    ],
+    "Habitats": [
+        "Beaches",
+        "Caves",
+        "Mountains"
     ]
 }

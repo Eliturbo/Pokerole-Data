@@ -115,5 +115,9 @@
             "Learned": "Ace",
             "Name": "Ice Punch"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Temperate, Deciduous Forests"
     ]
 }

@@ -96,5 +96,11 @@
             "Learned": "Ace",
             "Name": "Future Sight"
         }
+    ],
+    "Habitats": [
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Mountains",
+        "Ruins and Cemeteries",
+        "Woodlands"
     ]
 }

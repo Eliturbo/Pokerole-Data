@@ -147,5 +147,10 @@
             "Learned": "Ace",
             "Name": "Wide Guard"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Temperate, Deciduous Forests"
     ]
 }

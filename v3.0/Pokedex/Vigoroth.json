@@ -112,5 +112,10 @@
             "Learned": "Ace",
             "Name": "Hone Claws"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Tropical Jungles",
+        "Woodlands"
     ]
 }

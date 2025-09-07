@@ -127,5 +127,10 @@
             "Learned": "Ace",
             "Name": "Counter"
         }
+    ],
+    "Habitats": [
+        "Lakesides and Riversides",
+        "Ponds",
+        "Swamps, Bogs, and Marshes"
     ]
 }

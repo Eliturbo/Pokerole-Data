@@ -195,5 +195,9 @@
             "Learned": "Ace",
             "Name": "Bouncy Bubble"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Temperate, Deciduous Forests"
     ]
 }

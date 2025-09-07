@@ -125,5 +125,9 @@
             "Learned": "Ace",
             "Name": "Grass Whistle"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

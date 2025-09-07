@@ -115,5 +115,9 @@
             "Learned": "Ace",
             "Name": "Sweet Scent"
         }
+    ],
+    "Habitats": [
+        "Ponds",
+        "Swamps, Bogs, and Marshes"
     ]
 }

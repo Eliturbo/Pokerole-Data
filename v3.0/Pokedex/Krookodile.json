@@ -143,5 +143,8 @@
             "Learned": "Ace",
             "Name": "Dragon Tail"
         }
+    ],
+    "Habitats": [
+        "Deserts"
     ]
 }

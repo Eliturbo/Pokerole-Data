@@ -127,5 +127,9 @@
             "Learned": "Ace",
             "Name": "Ice Beam"
         }
+    ],
+    "Habitats": [
+        "Ponds",
+        "Swamps, Bogs, and Marshes"
     ]
 }

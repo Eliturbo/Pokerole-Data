@@ -123,5 +123,9 @@
             "Learned": "Ace",
             "Name": "Substitute"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

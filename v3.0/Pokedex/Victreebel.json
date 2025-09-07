@@ -135,5 +135,9 @@
             "Learned": "Ace",
             "Name": "Power Whip"
         }
+    ],
+    "Habitats": [
+        "Swamps, Bogs, and Marshes",
+        "Tropical Jungles"
     ]
 }

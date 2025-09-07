@@ -123,5 +123,9 @@
             "Learned": "Ace",
             "Name": "Rising Voltage"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Grasslands, Savannas, Plains, and Prairies"
     ]
 }

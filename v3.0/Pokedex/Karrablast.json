@@ -119,5 +119,10 @@
             "Learned": "Ace",
             "Name": "Horn Attack"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Swamps, Bogs, and Marshes",
+        "Temperate, Deciduous Forests"
     ]
 }

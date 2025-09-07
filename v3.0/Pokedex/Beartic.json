@@ -143,5 +143,10 @@
             "Learned": "Ace",
             "Name": "Swords Dance"
         }
+    ],
+    "Habitats": [
+        "Glaciers, Mountain Peaks, and Icy Caves",
+        "Polar Seas",
+        "Tundras and Boreal Forests"
     ]
 }

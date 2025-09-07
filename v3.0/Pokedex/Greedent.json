@@ -139,5 +139,10 @@
             "Learned": "Ace",
             "Name": "Psychic Fangs"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Tundras and Boreal Forests",
+        "Woodlands"
     ]
 }

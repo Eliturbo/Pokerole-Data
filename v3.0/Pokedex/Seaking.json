@@ -115,5 +115,10 @@
             "Learned": "Ace",
             "Name": "Drill Run"
         }
+    ],
+    "Habitats": [
+        "Lakes",
+        "Ponds",
+        "Streams and Rivers"
     ]
 }

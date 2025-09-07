@@ -125,5 +125,11 @@
             "Learned": "Ace",
             "Name": "Refresh"
         }
+    ],
+    "Habitats": [
+        "Lakes",
+        "Lakesides and Riversides",
+        "Ponds",
+        "Swamps, Bogs, and Marshes"
     ]
 }

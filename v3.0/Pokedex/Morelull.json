@@ -119,5 +119,9 @@
             "Learned": "Ace",
             "Name": "Light Screen"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

@@ -123,5 +123,9 @@
             "Learned": "Ace",
             "Name": "Scald"
         }
+    ],
+    "Habitats": [
+        "Beaches",
+        "Open Ocean and the Continental Shelf"
     ]
 }

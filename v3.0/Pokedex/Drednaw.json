@@ -131,5 +131,12 @@
             "Learned": "Ace",
             "Name": "Iron Defense"
         }
+    ],
+    "Habitats": [
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Lakesides and Riversides",
+        "Ponds",
+        "Streams and Rivers",
+        "Swamps, Bogs, and Marshes"
     ]
 }

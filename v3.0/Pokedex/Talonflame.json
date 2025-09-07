@@ -139,5 +139,9 @@
             "Learned": "Ace",
             "Name": "Double Team"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Woodlands"
     ]
 }

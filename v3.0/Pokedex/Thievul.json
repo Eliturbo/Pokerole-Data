@@ -147,5 +147,10 @@
             "Learned": "Ace",
             "Name": "Burning Jealousy"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

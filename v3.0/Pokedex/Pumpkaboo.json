@@ -118,5 +118,9 @@
             "Learned": "Ace",
             "Name": "Will-o-Wisp"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Fields and Meadows"
     ]
 }

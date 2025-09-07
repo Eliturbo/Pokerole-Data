@@ -36,9 +36,9 @@
     "DexDescription": "In ancient times, Qwilfish migrated to Hisuian regions to lay their eggs and evolve. People saw them as vermin, as they polluted their fishing waters. Overhunting happened and Qwilfish was forced to adapt.",
     "Evolutions": [
         {
-        "To": "Overqwil",
-        "Kind": "Level",
-        "Speed": "Medium"
+            "To": "Overqwil",
+            "Kind": "Level",
+            "Speed": "Medium"
         }
     ],
     "Image": "qwilfish-hisuian-form.png",
@@ -135,5 +135,10 @@
             "Learned": "Ace",
             "Name": "Aqua Jet"
         }
+    ],
+    "Habitats": [
+        "Oceanic Abysses",
+        "Open Ocean and the Continental Shelf",
+        "Polar Seas"
     ]
 }

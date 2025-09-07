@@ -125,5 +125,10 @@
             "Learned": "Ace",
             "Name": "Head Smash"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Mountains",
+        "Volcanoes"
     ]
 }

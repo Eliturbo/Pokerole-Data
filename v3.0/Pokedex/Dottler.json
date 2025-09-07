@@ -80,5 +80,9 @@
             "Learned": "Ace",
             "Name": "Recover"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Temperate, Deciduous Forests"
     ]
 }

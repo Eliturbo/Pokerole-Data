@@ -155,5 +155,9 @@
             "Learned": "Ace",
             "Name": "Expanding Force"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Glaciers, Mountain Peaks, and Icy Caves"
     ]
 }

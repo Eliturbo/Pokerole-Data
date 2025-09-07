@@ -119,5 +119,10 @@
             "Learned": "Ace",
             "Name": "Last Resort"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Temperate, Deciduous Forests"
     ]
 }

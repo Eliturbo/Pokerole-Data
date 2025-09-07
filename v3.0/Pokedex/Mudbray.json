@@ -123,5 +123,10 @@
             "Learned": "Ace",
             "Name": "Endure"
         }
+    ],
+    "Habitats": [
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Mountains",
+        "Swamps, Bogs, and Marshes"
     ]
 }

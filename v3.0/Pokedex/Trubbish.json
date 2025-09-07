@@ -123,5 +123,8 @@
             "Learned": "Ace",
             "Name": "Rollout"
         }
+    ],
+    "Habitats": [
+        "Cities"
     ]
 }

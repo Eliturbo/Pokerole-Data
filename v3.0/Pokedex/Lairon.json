@@ -132,5 +132,9 @@
             "Learned": "Ace",
             "Name": "Stomping Tantrum"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Mountains"
     ]
 }

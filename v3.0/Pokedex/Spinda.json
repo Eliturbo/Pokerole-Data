@@ -121,5 +121,9 @@
             "Learned": "Ace",
             "Name": "Baton Pass"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Mountains"
     ]
 }

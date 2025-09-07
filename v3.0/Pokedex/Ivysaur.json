@@ -132,5 +132,9 @@
             "Learned": "Ace",
             "Name": "Grass Pledge"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Tropical Jungles"
     ]
 }

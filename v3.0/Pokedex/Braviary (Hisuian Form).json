@@ -136,5 +136,9 @@
             "Learned": "Ace",
             "Name": "Hyper Beam"
         }
+    ],
+    "Habitats": [
+        "Swamps, Bogs, and Marshes",
+        "Tundras and Boreal Forests"
     ]
 }

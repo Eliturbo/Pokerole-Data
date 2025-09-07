@@ -119,5 +119,9 @@
             "Learned": "Ace",
             "Name": "Gastro Acid"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Temperate, Deciduous Forests"
     ]
 }

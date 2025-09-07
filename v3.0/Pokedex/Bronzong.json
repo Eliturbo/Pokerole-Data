@@ -143,5 +143,9 @@
             "Learned": "Ace",
             "Name": "Body Press"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Ruins and Cemeteries"
     ]
 }

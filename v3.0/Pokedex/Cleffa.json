@@ -96,5 +96,8 @@
             "Learned": "Ace",
             "Name": "Wonder Room"
         }
+    ],
+    "Habitats": [
+        "Mountains"
     ]
 }

@@ -129,5 +129,8 @@
             "Learned": "Ace",
             "Name": "Scorching Sands"
         }
+    ],
+    "Habitats": [
+        "Volcanoes"
     ]
 }

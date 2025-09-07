@@ -139,5 +139,10 @@
             "Learned": "Ace",
             "Name": "Wish"
         }
+    ],
+    "Habitats": [
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Lakesides and Riversides",
+        "Mountains"
     ]
 }

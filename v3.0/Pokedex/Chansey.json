@@ -145,5 +145,10 @@
             "Learned": "Ace",
             "Name": "Present"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Fields and Meadows",
+        "Temperate, Deciduous Forests"
     ]
 }

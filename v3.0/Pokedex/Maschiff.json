@@ -115,5 +115,9 @@
             "Learned": "Ace",
             "Name": "Thunder Fang"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Temperate, Deciduous Forests"
     ]
 }

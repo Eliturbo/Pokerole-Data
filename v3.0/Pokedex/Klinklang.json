@@ -135,5 +135,10 @@
             "Learned": "Ace",
             "Name": "Trick Room"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Cities",
+        "Electromagnetically-Active Areas"
     ]
 }

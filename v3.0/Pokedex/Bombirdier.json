@@ -129,5 +129,11 @@
             "Learned": "Ace",
             "Name": "Stone Edge"
         }
+    ],
+    "Habitats": [
+        "Beaches",
+        "Lakesides and Riversides",
+        "Mountains",
+        "Open Ocean and the Continental Shelf"
     ]
 }

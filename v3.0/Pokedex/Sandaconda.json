@@ -139,5 +139,8 @@
             "Learned": "Ace",
             "Name": "Body Press"
         }
+    ],
+    "Habitats": [
+        "Deserts"
     ]
 }

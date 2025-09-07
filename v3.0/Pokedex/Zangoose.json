@@ -129,5 +129,9 @@
             "Learned": "Ace",
             "Name": "Throat Chop"
         }
+    ],
+    "Habitats": [
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Lakesides and Riversides"
     ]
 }

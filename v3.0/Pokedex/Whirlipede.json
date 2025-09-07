@@ -128,5 +128,9 @@
             "Learned": "Ace",
             "Name": "Steel Roller"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

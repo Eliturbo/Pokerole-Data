@@ -121,5 +121,10 @@
             "Learned": "Ace",
             "Name": "Lunge"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Ponds",
+        "Temperate, Deciduous Forests"
     ]
 }

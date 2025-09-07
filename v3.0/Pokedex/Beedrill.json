@@ -140,5 +140,9 @@
             "Learned": "Ace",
             "Name": "Outrage"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

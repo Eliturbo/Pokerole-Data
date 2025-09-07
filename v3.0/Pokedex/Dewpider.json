@@ -127,5 +127,10 @@
             "Learned": "Ace",
             "Name": "Power Split"
         }
+    ],
+    "Habitats": [
+        "Lakesides and Riversides",
+        "Ponds",
+        "Streams and Rivers"
     ]
 }

@@ -84,5 +84,9 @@
             "Learned": "Ace",
             "Name": "Seismic Toss"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Mountains"
     ]
 }

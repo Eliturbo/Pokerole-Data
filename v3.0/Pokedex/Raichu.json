@@ -135,5 +135,9 @@
             "Learned": "Ace",
             "Name": "Fly"
         }
+    ],
+    "Habitats": [
+        "Electromagnetically-Active Areas",
+        "Temperate, Deciduous Forests"
     ]
 }

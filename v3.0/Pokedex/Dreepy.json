@@ -79,5 +79,11 @@
             "Learned": "Ace",
             "Name": "Baton Pass"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Beaches",
+        "Lakes",
+        "Lakesides and Riversides"
     ]
 }

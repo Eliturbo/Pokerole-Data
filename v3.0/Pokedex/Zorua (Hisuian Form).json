@@ -127,5 +127,10 @@
             "Learned": "Ace",
             "Name": "Memento"
         }
+    ],
+    "Habitats": [
+        "Ruins and Cemeteries",
+        "Tundras and Boreal Forests",
+        "Woodlands"
     ]
 }

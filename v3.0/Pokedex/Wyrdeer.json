@@ -143,5 +143,9 @@
             "Learned": "Ace",
             "Name": "Psyshield Bash"
         }
+    ],
+    "Habitats": [
+        "Mountains",
+        "Tundras and Boreal Forests"
     ]
 }

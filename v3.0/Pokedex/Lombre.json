@@ -128,5 +128,9 @@
             "Learned": "Ace",
             "Name": "Ice Punch"
         }
+    ],
+    "Habitats": [
+        "Ponds",
+        "Swamps, Bogs, and Marshes"
     ]
 }

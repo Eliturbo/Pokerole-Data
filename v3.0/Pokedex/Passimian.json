@@ -137,5 +137,9 @@
             "Learned": "Ace",
             "Name": "Iron Head"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Tropical Jungles"
     ]
 }

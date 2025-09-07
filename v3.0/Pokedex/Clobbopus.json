@@ -115,5 +115,10 @@
             "Learned": "Ace",
             "Name": "Ice Punch"
         }
+    ],
+    "Habitats": [
+        "Beaches",
+        "Open Ocean and the Continental Shelf",
+        "Polar Seas"
     ]
 }

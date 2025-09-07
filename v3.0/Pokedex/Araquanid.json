@@ -139,5 +139,10 @@
             "Learned": "Ace",
             "Name": "Reflect"
         }
+    ],
+    "Habitats": [
+        "Lakesides and Riversides",
+        "Ponds",
+        "Streams and Rivers"
     ]
 }

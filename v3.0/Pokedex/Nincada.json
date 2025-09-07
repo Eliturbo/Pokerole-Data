@@ -108,5 +108,9 @@
             "Learned": "Ace",
             "Name": "Final Gambit"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

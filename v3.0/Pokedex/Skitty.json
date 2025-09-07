@@ -143,5 +143,9 @@
             "Learned": "Ace",
             "Name": "Tickle"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Temperate, Deciduous Forests"
     ]
 }

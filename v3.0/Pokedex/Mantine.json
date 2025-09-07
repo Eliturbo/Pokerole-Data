@@ -131,5 +131,9 @@
             "Learned": "Ace",
             "Name": "Mud Sport"
         }
+    ],
+    "Habitats": [
+        "Open Ocean and the Continental Shelf",
+        "Tropical Seas and Coral Reefs"
     ]
 }

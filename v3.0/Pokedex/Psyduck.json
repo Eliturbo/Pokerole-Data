@@ -119,5 +119,11 @@
             "Learned": "Ace",
             "Name": "Future Sight"
         }
+    ],
+    "Habitats": [
+        "Lakes",
+        "Lakesides and Riversides",
+        "Ponds",
+        "Streams and Rivers"
     ]
 }

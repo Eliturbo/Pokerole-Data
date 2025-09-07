@@ -131,5 +131,12 @@
             "Learned": "Ace",
             "Name": "Misty Explosion"
         }
+    ],
+    "Habitats": [
+        "Lakes",
+        "Lakesides and Riversides",
+        "Ponds",
+        "Streams and Rivers",
+        "Swamps, Bogs, and Marshes"
     ]
 }

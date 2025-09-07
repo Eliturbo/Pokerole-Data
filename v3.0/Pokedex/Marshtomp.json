@@ -148,5 +148,9 @@
             "Learned": "Ace",
             "Name": "Dynamic Punch"
         }
+    ],
+    "Habitats": [
+        "Beaches",
+        "Swamps, Bogs, and Marshes"
     ]
 }

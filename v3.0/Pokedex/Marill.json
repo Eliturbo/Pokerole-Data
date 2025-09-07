@@ -137,5 +137,12 @@
             "Learned": "Ace",
             "Name": "Ice Punch"
         }
+    ],
+    "Habitats": [
+        "Lakes",
+        "Lakesides and Riversides",
+        "Ponds",
+        "Streams and Rivers",
+        "Swamps, Bogs, and Marshes"
     ]
 }

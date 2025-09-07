@@ -140,5 +140,9 @@
             "Learned": "Ace",
             "Name": "Blast Burn"
         }
+    ],
+    "Habitats": [
+        "Ruins and Cemeteries",
+        "Woodlands"
     ]
 }

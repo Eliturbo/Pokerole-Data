@@ -147,5 +147,11 @@
             "Learned": "Ace",
             "Name": "Fissure"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Beaches",
+        "Caves",
+        "Mountains"
     ]
 }

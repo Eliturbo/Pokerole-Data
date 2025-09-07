@@ -147,5 +147,9 @@
             "Learned": "Ace",
             "Name": "Future Sight"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Mountains"
     ]
 }

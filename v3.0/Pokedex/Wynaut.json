@@ -75,5 +75,9 @@
             "Learned": "Advanced",
             "Name": "Hold Hands"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Temperate, Deciduous Forests"
     ]
 }

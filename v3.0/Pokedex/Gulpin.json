@@ -123,5 +123,10 @@
             "Learned": "Ace",
             "Name": "Seed Bomb"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Swamps, Bogs, and Marshes"
     ]
 }

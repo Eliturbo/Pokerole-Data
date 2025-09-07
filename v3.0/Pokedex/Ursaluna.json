@@ -148,5 +148,9 @@
             "Learned": "Ace",
             "Name": "Giga Impact"
         }
+    ],
+    "Habitats": [
+        "Swamps, Bogs, and Marshes",
+        "Tundras and Boreal Forests"
     ]
 }

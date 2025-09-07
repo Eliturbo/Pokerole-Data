@@ -119,5 +119,9 @@
             "Learned": "Ace",
             "Name": "Thunder Punch"
         }
+    ],
+    "Habitats": [
+        "Mountains",
+        "Temperate, Deciduous Forests"
     ]
 }

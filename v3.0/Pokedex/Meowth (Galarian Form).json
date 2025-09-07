@@ -111,5 +111,11 @@
             "Learned": "Ace",
             "Name": "Charm"
         }
+    ],
+    "Habitats": [
+        "Beaches",
+        "Glaciers, Mountain Peaks, and Icy Caves",
+        "Lakesides and Riversides",
+        "Tundras and Boreal Forests"
     ]
 }

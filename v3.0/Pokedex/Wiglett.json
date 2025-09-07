@@ -111,5 +111,9 @@
             "Learned": "Ace",
             "Name": "Agility"
         }
+    ],
+    "Habitats": [
+        "Beaches",
+        "Tropical Seas and Coral Reefs"
     ]
 }

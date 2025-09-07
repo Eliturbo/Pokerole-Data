@@ -128,5 +128,9 @@
             "Learned": "Ace",
             "Name": "Mud Sport"
         }
+    ],
+    "Habitats": [
+        "Beaches",
+        "Lakesides and Riversides"
     ]
 }

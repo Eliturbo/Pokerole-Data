@@ -123,5 +123,12 @@
             "Learned": "Ace",
             "Name": "Mega Kick"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Caves",
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Lakesides and Riversides",
+        "Tropical Jungles"
     ]
 }

@@ -111,5 +111,10 @@
             "Learned": "Ace",
             "Name": "Dragon Breath"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Caves",
+        "Mountains"
     ]
 }

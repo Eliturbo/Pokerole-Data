@@ -119,5 +119,9 @@
             "Learned": "Ace",
             "Name": "Fire Pledge"
         }
+    ],
+    "Habitats": [
+        "Mountains",
+        "Volcanoes"
     ]
 }

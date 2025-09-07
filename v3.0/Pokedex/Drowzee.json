@@ -123,5 +123,11 @@
             "Learned": "Ace",
             "Name": "Psychic Terrain"
         }
+    ],
+    "Habitats": [
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Lakesides and Riversides",
+        "Temperate, Deciduous Forests",
+        "Tropical Jungles"
     ]
 }

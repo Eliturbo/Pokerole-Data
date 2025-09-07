@@ -119,5 +119,9 @@
             "Learned": "Ace",
             "Name": "Defense Curl"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Mountains"
     ]
 }

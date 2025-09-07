@@ -111,5 +111,9 @@
             "Learned": "Ace",
             "Name": "Bounce"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Tropical Jungles"
     ]
 }

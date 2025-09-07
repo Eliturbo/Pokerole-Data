@@ -129,5 +129,8 @@
             "Learned": "Ace",
             "Name": "Poison Tail"
         }
+    ],
+    "Habitats": [
+        "Caves"
     ]
 }

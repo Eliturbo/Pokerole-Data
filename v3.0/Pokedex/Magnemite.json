@@ -127,5 +127,8 @@
             "Learned": "Ace",
             "Name": "Signal Beam"
         }
+    ],
+    "Habitats": [
+        "Electromagnetically-Active Areas"
     ]
 }

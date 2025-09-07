@@ -107,5 +107,12 @@
             "Learned": "Ace",
             "Name": "Water Pulse"
         }
+    ],
+    "Habitats": [
+        "Electromagnetically-Active Areas",
+        "Lakesides and Riversides",
+        "Ponds",
+        "Streams and Rivers",
+        "Swamps, Bogs, and Marshes"
     ]
 }

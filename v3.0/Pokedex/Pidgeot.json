@@ -136,5 +136,10 @@
             "Learned": "Ace",
             "Name": "Sky Attack"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Temperate, Deciduous Forests"
     ]
 }

@@ -128,5 +128,11 @@
             "Learned": "Ace",
             "Name": "Outrage"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Beaches",
+        "Lakes",
+        "Lakesides and Riversides"
     ]
 }

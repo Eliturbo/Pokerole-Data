@@ -129,5 +129,12 @@
             "Learned": "Ace",
             "Name": "Self Destruct"
         }
+    ],
+    "Habitats": [
+        "Beaches",
+        "Oceanic Abysses",
+        "Open Ocean and the Continental Shelf",
+        "Polar Seas",
+        "Tropical Seas and Coral Reefs"
     ]
 }

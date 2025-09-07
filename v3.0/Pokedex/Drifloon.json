@@ -139,5 +139,9 @@
             "Learned": "Ace",
             "Name": "Sucker Punch"
         }
+    ],
+    "Habitats": [
+        "Mountains",
+        "Volcanoes"
     ]
 }

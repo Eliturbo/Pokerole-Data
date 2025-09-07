@@ -143,5 +143,9 @@
             "Learned": "Ace",
             "Name": "Icy Wind"
         }
+    ],
+    "Habitats": [
+        "Mountains",
+        "Volcanoes"
     ]
 }

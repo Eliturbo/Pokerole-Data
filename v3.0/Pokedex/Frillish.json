@@ -131,5 +131,11 @@
             "Learned": "Ace",
             "Name": "Giga Drain"
         }
+    ],
+    "Habitats": [
+        "Oceanic Abysses",
+        "Open Ocean and the Continental Shelf",
+        "Polar Seas",
+        "Tropical Seas and Coral Reefs"
     ]
 }

@@ -128,5 +128,11 @@
             "Learned": "Ace",
             "Name": "Perish Song"
         }
+    ],
+    "Habitats": [
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Mountains",
+        "Ruins and Cemeteries",
+        "Woodlands"
     ]
 }

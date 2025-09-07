@@ -147,5 +147,9 @@
             "Learned": "Ace",
             "Name": "Flash Cannon"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Caves"
     ]
 }

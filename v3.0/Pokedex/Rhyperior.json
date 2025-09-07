@@ -143,5 +143,11 @@
             "Learned": "Ace",
             "Name": "Breaking Swipe"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Caves",
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Mountains"
     ]
 }

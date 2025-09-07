@@ -135,5 +135,10 @@
             "Learned": "Ace",
             "Name": "Close Combat"
         }
+    ],
+    "Habitats": [
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Mountains",
+        "Swamps, Bogs, and Marshes"
     ]
 }

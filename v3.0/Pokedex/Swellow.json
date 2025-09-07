@@ -119,5 +119,9 @@
             "Learned": "Ace",
             "Name": "Roost"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Grasslands, Savannas, Plains, and Prairies"
     ]
 }

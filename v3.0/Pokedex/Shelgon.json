@@ -120,5 +120,9 @@
             "Learned": "Ace",
             "Name": "Dragon Pulse"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Caves"
     ]
 }

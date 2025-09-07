@@ -119,5 +119,8 @@
             "Learned": "Ace",
             "Name": "Heat Wave"
         }
+    ],
+    "Habitats": [
+        "Volcanoes"
     ]
 }

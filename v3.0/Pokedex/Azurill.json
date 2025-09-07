@@ -104,5 +104,12 @@
             "Learned": "Ace",
             "Name": "Fake Tears"
         }
+    ],
+    "Habitats": [
+        "Lakes",
+        "Lakesides and Riversides",
+        "Ponds",
+        "Streams and Rivers",
+        "Swamps, Bogs, and Marshes"
     ]
 }

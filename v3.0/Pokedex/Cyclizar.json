@@ -113,5 +113,9 @@
             "Learned": "Ace",
             "Name": "Draco Meteor"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Grasslands, Savannas, Plains, and Prairies"
     ]
 }

@@ -139,5 +139,10 @@
             "Learned": "Ace",
             "Name": "Scorching Sands"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Deserts",
+        "Grasslands, Savannas, Plains, and Prairies"
     ]
 }

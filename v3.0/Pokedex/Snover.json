@@ -115,5 +115,9 @@
             "Learned": "Ace",
             "Name": "Skull Bash"
         }
+    ],
+    "Habitats": [
+        "Glaciers, Mountain Peaks, and Icy Caves",
+        "Tundras and Boreal Forests"
     ]
 }

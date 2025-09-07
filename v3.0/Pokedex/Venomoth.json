@@ -139,5 +139,10 @@
             "Learned": "Ace",
             "Name": "Twister"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Tropical Jungles",
+        "Woodlands"
     ]
 }

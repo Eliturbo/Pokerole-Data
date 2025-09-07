@@ -155,5 +155,8 @@
             "Learned": "Ace",
             "Name": "Roost"
         }
+    ],
+    "Habitats": [
+        "Deserts"
     ]
 }

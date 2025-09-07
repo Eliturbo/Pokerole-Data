@@ -139,5 +139,9 @@
             "Learned": "Ace",
             "Name": "Mud Sport"
         }
+    ],
+    "Habitats": [
+        "Lakes",
+        "Ponds"
     ]
 }

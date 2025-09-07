@@ -121,5 +121,10 @@
             "Learned": "Ace",
             "Name": "Rising Voltage"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Electromagnetically-Active Areas",
+        "Fields and Meadows"
     ]
 }

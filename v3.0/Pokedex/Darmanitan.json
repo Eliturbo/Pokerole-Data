@@ -139,5 +139,9 @@
             "Learned": "Ace",
             "Name": "Rock Slide"
         }
+    ],
+    "Habitats": [
+        "Deserts",
+        "Ruins and Cemeteries"
     ]
 }

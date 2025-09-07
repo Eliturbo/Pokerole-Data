@@ -128,5 +128,9 @@
             "Learned": "Ace",
             "Name": "Rapid Spin"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Mountains"
     ]
 }

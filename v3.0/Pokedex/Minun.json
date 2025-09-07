@@ -137,5 +137,10 @@
             "Learned": "Ace",
             "Name": "Wish"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Electromagnetically-Active Areas",
+        "Fields and Meadows"
     ]
 }

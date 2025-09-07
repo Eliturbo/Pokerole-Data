@@ -115,5 +115,8 @@
             "Learned": "Ace",
             "Name": "Detect"
         }
+    ],
+    "Habitats": [
+        "Beaches"
     ]
 }

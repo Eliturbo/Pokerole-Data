@@ -115,5 +115,9 @@
             "Learned": "Ace",
             "Name": "Night Slash"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Deserts"
     ]
 }

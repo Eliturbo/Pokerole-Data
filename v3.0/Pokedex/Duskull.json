@@ -115,5 +115,11 @@
             "Learned": "Ace",
             "Name": "Wonder Room"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Ruins and Cemeteries",
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

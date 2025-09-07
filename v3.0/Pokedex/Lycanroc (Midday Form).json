@@ -152,5 +152,11 @@
             "Learned": "Ace",
             "Name": "Sandstorm"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Deserts",
+        "Mountains",
+        "Temperate, Deciduous Forests"
     ]
 }

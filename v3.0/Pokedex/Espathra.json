@@ -135,5 +135,10 @@
             "Learned": "Ace",
             "Name": "Psychic Terrain"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Deserts",
+        "Grasslands, Savannas, Plains, and Prairies"
     ]
 }

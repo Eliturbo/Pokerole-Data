@@ -136,5 +136,9 @@
             "Learned": "Ace",
             "Name": "Giga Impact"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Caves"
     ]
 }

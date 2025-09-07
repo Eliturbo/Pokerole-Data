@@ -134,5 +134,9 @@
             "Learned": "Ace",
             "Name": "Coaching"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Mountains"
     ]
 }

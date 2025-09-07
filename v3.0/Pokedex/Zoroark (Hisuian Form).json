@@ -143,5 +143,10 @@
             "Learned": "Ace",
             "Name": "Comeuppance"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

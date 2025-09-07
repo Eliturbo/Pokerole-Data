@@ -36,9 +36,9 @@
     "DexDescription": "Houndstone can be found resting in graveyards. It is said they guide and guard the souls of the departed. It is a fiercely loyal Pokémon that not even death could tear apart from its master.",
     "Evolutions": [
         {
-        "From": "Greavard",
-        "Kind": "Level",
-        "Speed": "Slow"
+            "From": "Greavard",
+            "Kind": "Level",
+            "Speed": "Slow"
         }
     ],
     "Image": "houndstone.png",
@@ -135,5 +135,11 @@
             "Learned": "Ace",
             "Name": "Destiny Bond"
         }
+    ],
+    "Habitats": [
+        "Mountains",
+        "Ruins and Cemeteries",
+        "Temperate, Deciduous Forests",
+        "Tundras and Boreal Forests"
     ]
 }

@@ -139,5 +139,11 @@
             "Learned": "Ace",
             "Name": "Ice Punch"
         }
+    ],
+    "Habitats": [
+        "Electromagnetically-Active Areas",
+        "Fields and Meadows",
+        "Mountains",
+        "Temperate, Deciduous Forests"
     ]
 }

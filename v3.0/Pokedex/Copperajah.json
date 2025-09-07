@@ -135,5 +135,11 @@
             "Learned": "Ace",
             "Name": "Steel Roller"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Lakesides and Riversides",
+        "Tropical Jungles"
     ]
 }

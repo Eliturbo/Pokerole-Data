@@ -128,5 +128,9 @@
             "Learned": "Ace",
             "Name": "Earthquake"
         }
+    ],
+    "Habitats": [
+        "Glaciers, Mountain Peaks, and Icy Caves",
+        "Polar Seas"
     ]
 }

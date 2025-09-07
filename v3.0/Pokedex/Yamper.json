@@ -127,5 +127,9 @@
             "Learned": "Ace",
             "Name": "Discharge"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Grasslands, Savannas, Plains, and Prairies"
     ]
 }

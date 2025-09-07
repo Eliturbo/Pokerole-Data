@@ -127,5 +127,10 @@
             "Learned": "Ace",
             "Name": "Fell Stinger"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

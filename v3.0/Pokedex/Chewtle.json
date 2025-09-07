@@ -107,5 +107,11 @@
             "Learned": "Ace",
             "Name": "Dive"
         }
+    ],
+    "Habitats": [
+        "Lakesides and Riversides",
+        "Ponds",
+        "Streams and Rivers",
+        "Swamps, Bogs, and Marshes"
     ]
 }

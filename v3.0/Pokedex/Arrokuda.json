@@ -123,5 +123,11 @@
             "Learned": "Ace",
             "Name": "Jaw Lock"
         }
+    ],
+    "Habitats": [
+        "Lakes",
+        "Open Ocean and the Continental Shelf",
+        "Streams and Rivers",
+        "Tropical Seas and Coral Reefs"
     ]
 }

@@ -127,5 +127,10 @@
             "Learned": "Ace",
             "Name": "Last Resort"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Mountains",
+        "Temperate, Deciduous Forests"
     ]
 }

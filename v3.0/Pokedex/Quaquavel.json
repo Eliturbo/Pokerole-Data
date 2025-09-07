@@ -44,108 +44,114 @@
     ],
     "Moves": [
         {
-           "Learned": "Starter",
-           "Name": "Pound"
+            "Learned": "Starter",
+            "Name": "Pound"
         },
         {
-           "Learned": "Starter",
-           "Name": "Growl"
+            "Learned": "Starter",
+            "Name": "Growl"
         },
         {
-           "Learned": "Rookie",
-           "Name": "Water Gun"
+            "Learned": "Rookie",
+            "Name": "Water Gun"
         },
         {
-           "Learned": "Rookie",
-           "Name": "Work Up"
+            "Learned": "Rookie",
+            "Name": "Work Up"
         },
         {
-           "Learned": "Standard",
-           "Name": "Wing Attack"
+            "Learned": "Standard",
+            "Name": "Wing Attack"
         },
         {
-           "Learned": "Standard",
-           "Name": "Aqua Jet"
+            "Learned": "Standard",
+            "Name": "Aqua Jet"
         },
         {
-           "Learned": "Standard",
-           "Name": "Water Pulse"
+            "Learned": "Standard",
+            "Name": "Water Pulse"
         },
         {
-           "Learned": "Standard",
-           "Name": "Low Sweep"
+            "Learned": "Standard",
+            "Name": "Low Sweep"
         },
         {
-           "Learned": "Advanced",
-           "Name": "Double Hit"
+            "Learned": "Advanced",
+            "Name": "Double Hit"
         },
         {
-           "Learned": "Advanced",
-           "Name": "Aqua Cutter"
+            "Learned": "Advanced",
+            "Name": "Aqua Cutter"
         },
         {
-           "Learned": "Advanced",
-           "Name": "Acrobatics"
+            "Learned": "Advanced",
+            "Name": "Acrobatics"
         },
         {
-           "Learned": "Advanced",
-           "Name": "Focus Energy"
+            "Learned": "Advanced",
+            "Name": "Focus Energy"
         },
         {
-           "Learned": "Advanced",
-           "Name": "Air Slash"
+            "Learned": "Advanced",
+            "Name": "Air Slash"
         },
         {
-           "Learned": "Advanced",
-           "Name": "Aqua Step"
+            "Learned": "Advanced",
+            "Name": "Aqua Step"
         },
         {
-           "Learned": "Expert",
-           "Name": "Roost"
+            "Learned": "Expert",
+            "Name": "Roost"
         },
         {
-           "Learned": "Expert",
-           "Name": "Detect"
+            "Learned": "Expert",
+            "Name": "Detect"
         },
         {
-           "Learned": "Expert",
-           "Name": "Mega Kick"
+            "Learned": "Expert",
+            "Name": "Mega Kick"
         },
         {
-           "Learned": "Expert",
-           "Name": "Air Cutter"
+            "Learned": "Expert",
+            "Name": "Air Cutter"
         },
         {
-           "Learned": "Expert",
-           "Name": "Feather Dance"
+            "Learned": "Expert",
+            "Name": "Feather Dance"
         },
         {
-           "Learned": "Expert",
-           "Name": "Liquidation"
+            "Learned": "Expert",
+            "Name": "Liquidation"
         },
         {
-           "Learned": "Expert",
-           "Name": "Close Combat"
+            "Learned": "Expert",
+            "Name": "Close Combat"
         },
         {
-           "Learned": "Expert",
-           "Name": "Wave Crash"
+            "Learned": "Expert",
+            "Name": "Wave Crash"
         },
         {
-           "Learned": "Ace",
-           "Name": "Swords Dance"
+            "Learned": "Ace",
+            "Name": "Swords Dance"
         },
         {
-           "Learned": "Ace",
-           "Name": "Brave Bird"
+            "Learned": "Ace",
+            "Name": "Brave Bird"
         },
         {
-           "Learned": "Ace",
-           "Name": "Ice Spinner"
+            "Learned": "Ace",
+            "Name": "Ice Spinner"
         },
         {
-           "Learned": "Ace",
-           "Name": "Hydro Cannon"
+            "Learned": "Ace",
+            "Name": "Hydro Cannon"
         }
+    ],
+    "Habitats": [
+        "Lakes",
+        "Lakesides and Riversides",
+        "Ponds",
+        "Streams and Rivers"
     ]
 }

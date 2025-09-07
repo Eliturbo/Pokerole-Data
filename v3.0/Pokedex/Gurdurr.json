@@ -131,5 +131,11 @@
             "Learned": "Ace",
             "Name": "Thunder Punch"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Mountains",
+        "Temperate, Deciduous Forests",
+        "Tundras and Boreal Forests"
     ]
 }

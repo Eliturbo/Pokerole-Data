@@ -144,5 +144,8 @@
             "Learned": "Ace",
             "Name": "Swallow"
         }
+    ],
+    "Habitats": [
+        "Cities"
     ]
 }

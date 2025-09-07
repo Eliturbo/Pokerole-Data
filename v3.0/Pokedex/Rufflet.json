@@ -125,5 +125,10 @@
             "Learned": "Ace",
             "Name": "Heat Wave"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Swamps, Bogs, and Marshes",
+        "Tundras and Boreal Forests"
     ]
 }

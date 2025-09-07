@@ -156,5 +156,9 @@
             "Learned": "Ace",
             "Name": "Hydro Cannon"
         }
+    ],
+    "Habitats": [
+        "Beaches",
+        "Swamps, Bogs, and Marshes"
     ]
 }

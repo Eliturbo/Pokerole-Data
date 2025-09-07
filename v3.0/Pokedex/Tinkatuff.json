@@ -123,5 +123,9 @@
             "Learned": "Ace",
             "Name": "Fake Tears"
         }
+    ],
+    "Habitats": [
+        "Mountains",
+        "Ruins and Cemeteries"
     ]
 }

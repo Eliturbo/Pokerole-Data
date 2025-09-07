@@ -144,5 +144,10 @@
             "Learned": "Ace",
             "Name": "Swords Dance"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Caves",
+        "Volcanoes"
     ]
 }

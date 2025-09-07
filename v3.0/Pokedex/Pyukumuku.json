@@ -137,5 +137,10 @@
             "Learned": "Ace",
             "Name": "Protect"
         }
+    ],
+    "Habitats": [
+        "Beaches",
+        "Oceanic Abysses",
+        "Tropical Seas and Coral Reefs"
     ]
 }

@@ -111,5 +111,11 @@
             "Learned": "Ace",
             "Name": "Body Slam"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Beaches",
+        "Caves",
+        "Mountains"
     ]
 }

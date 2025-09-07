@@ -131,5 +131,12 @@
             "Learned": "Ace",
             "Name": "Muddy Water"
         }
+    ],
+    "Habitats": [
+        "Electromagnetically-Active Areas",
+        "Lakesides and Riversides",
+        "Ponds",
+        "Streams and Rivers",
+        "Swamps, Bogs, and Marshes"
     ]
 }

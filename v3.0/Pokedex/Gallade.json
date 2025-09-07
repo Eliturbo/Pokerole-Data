@@ -160,5 +160,8 @@
             "Learned": "Ace",
             "Name": "Destiny Bond"
         }
+    ],
+    "Habitats": [
+        "Cities"
     ]
 }

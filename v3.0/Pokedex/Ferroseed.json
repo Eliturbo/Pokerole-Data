@@ -115,5 +115,8 @@
             "Learned": "Ace",
             "Name": "Seed Bomb"
         }
+    ],
+    "Habitats": [
+        "Caves"
     ]
 }

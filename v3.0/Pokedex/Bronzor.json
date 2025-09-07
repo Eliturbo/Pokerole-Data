@@ -127,5 +127,9 @@
             "Learned": "Ace",
             "Name": "Signal Beam"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Ruins and Cemeteries"
     ]
 }

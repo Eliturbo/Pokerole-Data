@@ -148,5 +148,10 @@
             "Learned": "Ace",
             "Name": "Smack Down"
         }
+    ],
+    "Habitats": [
+        "Mountains",
+        "Temperate, Deciduous Forests",
+        "Tropical Jungles"
     ]
 }

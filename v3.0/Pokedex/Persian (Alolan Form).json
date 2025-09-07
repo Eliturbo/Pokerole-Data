@@ -139,5 +139,9 @@
             "Learned": "Ace",
             "Name": "Lash Out"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Fields and Meadows"
     ]
 }

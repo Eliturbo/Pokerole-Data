@@ -80,5 +80,9 @@
             "Learned": "Ace",
             "Name": "Endure"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Temperate, Deciduous Forests"
     ]
 }

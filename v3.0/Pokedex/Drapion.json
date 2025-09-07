@@ -147,5 +147,9 @@
             "Learned": "Ace",
             "Name": "Agility"
         }
+    ],
+    "Habitats": [
+        "Deserts",
+        "Swamps, Bogs, and Marshes"
     ]
 }

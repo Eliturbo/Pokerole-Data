@@ -141,5 +141,9 @@
             "Learned": "Ace",
             "Name": "Brutal Swing"
         }
+    ],
+    "Habitats": [
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Lakesides and Riversides"
     ]
 }

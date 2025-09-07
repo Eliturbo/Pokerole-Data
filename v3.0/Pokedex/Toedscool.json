@@ -123,5 +123,9 @@
             "Learned": "Ace",
             "Name": "Toxic Spikes"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

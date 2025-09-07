@@ -128,5 +128,10 @@
             "Learned": "Ace",
             "Name": "Haze"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Ruins and Cemeteries",
+        "Woodlands"
     ]
 }

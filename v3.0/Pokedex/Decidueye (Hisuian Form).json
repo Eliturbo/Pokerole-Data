@@ -140,5 +140,9 @@
             "Learned": "Ace",
             "Name": "Frenzy Plant"
         }
+    ],
+    "Habitats": [
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Temperate, Deciduous Forests"
     ]
 }

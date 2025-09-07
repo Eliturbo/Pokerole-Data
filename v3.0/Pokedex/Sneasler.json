@@ -132,5 +132,10 @@
             "Learned": "Ace",
             "Name": "Giga Impact"
         }
+    ],
+    "Habitats": [
+        "Glaciers, Mountain Peaks, and Icy Caves",
+        "Mountains",
+        "Tundras and Boreal Forests"
     ]
 }

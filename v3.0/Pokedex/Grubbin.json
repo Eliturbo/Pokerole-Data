@@ -99,5 +99,10 @@
             "Learned": "Ace",
             "Name": "Harden"
         }
+    ],
+    "Habitats": [
+        "Electromagnetically-Active Areas",
+        "Tropical Jungles",
+        "Woodlands"
     ]
 }

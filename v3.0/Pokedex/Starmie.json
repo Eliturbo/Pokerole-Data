@@ -119,5 +119,10 @@
             "Learned": "Ace",
             "Name": "Meteor Beam"
         }
+    ],
+    "Habitats": [
+        "Open Ocean and the Continental Shelf",
+        "Polar Seas",
+        "Tropical Seas and Coral Reefs"
     ]
 }

@@ -115,5 +115,9 @@
             "Learned": "Ace",
             "Name": "Disable"
         }
+    ],
+    "Habitats": [
+        "Fields and Meadows",
+        "Woodlands"
     ]
 }

@@ -160,5 +160,9 @@
             "Learned": "Ace",
             "Name": "Aqua Tail"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Mountains"
     ]
 }

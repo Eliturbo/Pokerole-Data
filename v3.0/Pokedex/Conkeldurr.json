@@ -142,5 +142,11 @@
             "Learned": "Ace",
             "Name": "High Horsepower"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Mountains",
+        "Temperate, Deciduous Forests",
+        "Tundras and Boreal Forests"
     ]
 }

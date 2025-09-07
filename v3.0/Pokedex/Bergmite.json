@@ -129,5 +129,9 @@
             "Learned": "Ace",
             "Name": "Endure"
         }
+    ],
+    "Habitats": [
+        "Glaciers, Mountain Peaks, and Icy Caves",
+        "Polar Seas"
     ]
 }

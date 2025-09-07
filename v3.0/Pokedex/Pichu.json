@@ -96,5 +96,10 @@
             "Learned": "Ace",
             "Name": "Present"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Electromagnetically-Active Areas",
+        "Temperate, Deciduous Forests"
     ]
 }

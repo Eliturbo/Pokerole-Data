@@ -125,5 +125,9 @@
             "Learned": "Ace",
             "Name": "Imprison"
         }
+    ],
+    "Habitats": [
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Ruins and Cemeteries"
     ]
 }

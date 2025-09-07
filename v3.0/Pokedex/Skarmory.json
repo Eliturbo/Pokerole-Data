@@ -129,5 +129,10 @@
             "Learned": "Ace",
             "Name": "Night Slash"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Mountains",
+        "Tundras and Boreal Forests"
     ]
 }

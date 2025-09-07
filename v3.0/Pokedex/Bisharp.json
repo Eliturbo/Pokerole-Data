@@ -135,5 +135,10 @@
             "Learned": "Ace",
             "Name": "Magnet Rise"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Lakesides and Riversides",
+        "Mountains"
     ]
 }

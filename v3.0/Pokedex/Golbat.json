@@ -129,5 +129,8 @@
             "Learned": "Ace",
             "Name": "Super Fang"
         }
+    ],
+    "Habitats": [
+        "Caves"
     ]
 }

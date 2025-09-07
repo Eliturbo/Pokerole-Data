@@ -156,5 +156,9 @@
             "Learned": "Ace",
             "Name": "Coaching"
         }
+    ],
+    "Habitats": [
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Volcanoes"
     ]
 }

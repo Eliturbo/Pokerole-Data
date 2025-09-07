@@ -67,5 +67,9 @@
             "Learned": "Expert",
             "Name": "Destiny Bond"
         }
+    ],
+    "Habitats": [
+        "Caves",
+        "Temperate, Deciduous Forests"
     ]
 }

@@ -140,5 +140,8 @@
             "Learned": "Ace",
             "Name": "Confuse Ray"
         }
+    ],
+    "Habitats": [
+        "Cities"
     ]
 }

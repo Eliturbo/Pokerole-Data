@@ -115,5 +115,9 @@
             "Learned": "Ace",
             "Name": "Metronome"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Woodlands"
     ]
 }

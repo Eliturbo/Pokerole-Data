@@ -135,5 +135,10 @@
             "Learned": "Ace",
             "Name": "Giga Impact"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Swamps, Bogs, and Marshes",
+        "Tundras and Boreal Forests"
     ]
 }

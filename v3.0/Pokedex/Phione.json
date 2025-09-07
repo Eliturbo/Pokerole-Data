@@ -125,5 +125,9 @@
             "Learned": "Ace",
             "Name": "Last Resort"
         }
+    ],
+    "Habitats": [
+        "Open Ocean and the Continental Shelf",
+        "Tropical Seas and Coral Reefs"
     ]
 }

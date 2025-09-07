@@ -135,5 +135,10 @@
             "Learned": "Ace",
             "Name": "Beat Up"
         }
+    ],
+    "Habitats": [
+        "Mountains",
+        "Temperate, Deciduous Forests",
+        "Tropical Jungles"
     ]
 }

@@ -139,5 +139,9 @@
             "Learned": "Ace",
             "Name": "Heal Bell"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Temperate, Deciduous Forests"
     ]
 }

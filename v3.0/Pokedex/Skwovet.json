@@ -123,5 +123,10 @@
             "Learned": "Ace",
             "Name": "Dig"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Tundras and Boreal Forests",
+        "Woodlands"
     ]
 }

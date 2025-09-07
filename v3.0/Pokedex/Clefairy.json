@@ -157,5 +157,8 @@
             "Learned": "Ace",
             "Name": "Heal Bell"
         }
+    ],
+    "Habitats": [
+        "Mountains"
     ]
 }

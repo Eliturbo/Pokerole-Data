@@ -143,5 +143,9 @@
             "Learned": "Ace",
             "Name": "Body Press"
         }
+    ],
+    "Habitats": [
+        "Glaciers, Mountain Peaks, and Icy Caves",
+        "Polar Seas"
     ]
 }

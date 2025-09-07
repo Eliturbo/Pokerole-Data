@@ -120,5 +120,9 @@
             "Learned": "Ace",
             "Name": "Acid Spray"
         }
+    ],
+    "Habitats": [
+        "Swamps, Bogs, and Marshes",
+        "Tropical Jungles"
     ]
 }

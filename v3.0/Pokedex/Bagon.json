@@ -111,5 +111,9 @@
             "Learned": "Ace",
             "Name": "Dragon Rage"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Caves"
     ]
 }

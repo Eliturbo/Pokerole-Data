@@ -135,5 +135,12 @@
             "Learned": "Ace",
             "Name": "Steel Beam"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Cities",
+        "Swamps, Bogs, and Marshes",
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

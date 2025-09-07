@@ -133,5 +133,9 @@
             "Learned": "Ace",
             "Name": "Tailwind"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Fields and Meadows"
     ]
 }

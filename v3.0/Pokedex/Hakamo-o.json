@@ -132,5 +132,10 @@
             "Learned": "Ace",
             "Name": "Uproar"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Caves",
+        "Mountains"
     ]
 }

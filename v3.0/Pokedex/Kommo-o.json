@@ -147,5 +147,10 @@
             "Learned": "Ace",
             "Name": "Draco Meteor"
         }
+    ],
+    "Habitats": [
+        "Badlands, Scrublands, and Wastelands",
+        "Caves",
+        "Mountains"
     ]
 }

@@ -139,5 +139,10 @@
             "Learned": "Ace",
             "Name": "Nasty Plot"
         }
+    ],
+    "Habitats": [
+        "Lakesides and Riversides",
+        "Temperate, Deciduous Forests",
+        "Tropical Jungles"
     ]
 }

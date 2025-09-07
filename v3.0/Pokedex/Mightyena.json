@@ -147,5 +147,10 @@
             "Learned": "Ace",
             "Name": "Snatch"
         }
+    ],
+    "Habitats": [
+        "Grasslands, Savannas, Plains, and Prairies",
+        "Temperate, Deciduous Forests",
+        "Tundras and Boreal Forests"
     ]
 }

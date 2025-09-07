@@ -152,5 +152,9 @@
             "Learned": "Ace",
             "Name": "Memento"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Temperate, Deciduous Forests"
     ]
 }

@@ -151,5 +151,9 @@
             "Learned": "Ace",
             "Name": "Baton Pass"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Woodlands"
     ]
 }

@@ -120,5 +120,9 @@
             "Learned": "Ace",
             "Name": "Aerial Ace"
         }
+    ],
+    "Habitats": [
+        "Cities",
+        "Fields and Meadows"
     ]
 }

@@ -127,5 +127,10 @@
             "Learned": "Ace",
             "Name": "Toxic Thread"
         }
+    ],
+    "Habitats": [
+        "Temperate, Deciduous Forests",
+        "Tropical Jungles",
+        "Woodlands"
     ]
 }
